@@ -19,7 +19,8 @@
     "FAILS if that leaves nothing to check.",
     "",
     "Cases pin BOTH --peak-shape gaussian AND --mobility-std-target 0: the first turns off the per-peptide elution shape, the second the per-ion mobility width. Both are needed to reproduce the pre-EMG binary, because per-ion mobility changes the rendered SIGNAL (analysis.tdf_bin), not just metadata -- the only change in this line of work that does.",
-    "The thermo case also pins --min-peak-intensity 1 and --min-peak-intensity-ms2 1: since 1f4a949 (2026-08-29) render_thermo defaults to inheriting the template's per-level reporting floor, and the pre-EMG parent used a fixed floor of 1. Unpinned, the new default moved the .raw hash although the Gaussian path did not change."
+    "The thermo case also pins --min-peak-intensity 1 and --min-peak-intensity-ms2 1: since 1f4a949 (2026-08-29) render_thermo defaults to inheriting the template's per-level reporting floor, and the pre-EMG parent used a fixed floor of 1. Unpinned, the new default moved the .raw hash although the Gaussian path did not change.",
+    "2026-12-01: sciex.mzML re-pinned for timsim-core 0.1.1 (mzdata 0.69 via the MS-Simulation fork, fix/empty-precursor-list). The old mzdata wrote an invalid indexed-mzML fileChecksum (an MD5-length value, not the SHA-1 the schema requires). Rendered by the old and new binary from the same fixtures, the two files differ in exactly two lines (offsets aside): <fileChecksum> (now the valid SHA-1) and the PSI-MS cv version attribute (4.1.222 -> 4.2.11). Every spectrum, binary array and isolation window is identical, so the rendered SIGNAL still equals the parent; parent_equal is false only because those two metadata bytes moved."
   ],
   "parent_commit": "52e6c91",
   "head_flag": "--peak-shape gaussian",
@@ -245,8 +246,8 @@
           "path": "sciex.mzML",
           "role": "signal",
           "hash": "file_sha256",
-          "sha256": "4fcb4c0bca10db3371c45e537241239d253f088eeaac69da11e3f91f81e880cc",
-          "parent_equal": true
+          "sha256": "61e5042f2fbe615b6eed87c52961d6e88e3bb53637dd1228a68d30bce997b3a3",
+          "parent_equal": false
         },
         {
           "path": "truth.parquet",
