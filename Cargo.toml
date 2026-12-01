@@ -58,7 +58,7 @@ ms-io = { version = "0.2.0", optional = true }
 # no extra build time, and no second bundled SQLite in the binary.
 rusqlite = { version = "0.32.1", features = ["bundled"], optional = true }
 # The v2 sim engine — only the Thermo `.raw` writer seam (render_thermo bin) uses it. Optional.
-timsim-core = { version = "0.1.1", optional = true }
+timsim-core = { version = "0.1.2", optional = true }
 # The peptide-ion spectrum machinery (precursor + fragment isotopic spectra) the render uses. Optional,
 # alongside ms-io, so the lightweight tools don't pull it.
 mscore = { version = "0.5.0", optional = true }
@@ -139,6 +139,6 @@ required-features = ["tdf"]
 # mzdata >= 0.67.3 writes valid indexed-mzML checksums but also an empty <precursorList> on every
 # MS1 spectrum, which the mzML schema rejects. Until the fix is released upstream, binaries built
 # from this repository (cargo install --git / --locked) use the MS-Simulation fork: v0.69.0 plus that
-# one fix (fix/empty-precursor-list). Library users of timsim-core get crates.io mzdata.
+# its mzML writer fixes (fix/empty-precursor-list: no empty precursorList or componentList, a valid run id). Library users of timsim-core get crates.io mzdata.
 [patch.crates-io]
-mzdata = { git = "https://github.com/MS-Simulation/mzdata", rev = "d2006970f04af9298de5134724843bfd89b384e5" }
+mzdata = { git = "https://github.com/MS-Simulation/mzdata", rev = "5894e3084a97bdbc017c9cc7e269d11b382dbc37" }

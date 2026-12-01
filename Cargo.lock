@@ -1642,7 +1642,7 @@ checksum = "743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d"
 [[package]]
 name = "mzdata"
 version = "0.69.0"
-source = "git+https://github.com/MS-Simulation/mzdata?rev=d2006970f04af9298de5134724843bfd89b384e5#d2006970f04af9298de5134724843bfd89b384e5"
+source = "git+https://github.com/MS-Simulation/mzdata?rev=5894e3084a97bdbc017c9cc7e269d11b382dbc37#5894e3084a97bdbc017c9cc7e269d11b382dbc37"
 dependencies = [
  "base64-simd",
  "bitflags",
@@ -1670,7 +1670,7 @@ dependencies = [
 [[package]]
 name = "mzdata-bindata"
 version = "0.69.0"
-source = "git+https://github.com/MS-Simulation/mzdata?rev=d2006970f04af9298de5134724843bfd89b384e5#d2006970f04af9298de5134724843bfd89b384e5"
+source = "git+https://github.com/MS-Simulation/mzdata?rev=5894e3084a97bdbc017c9cc7e269d11b382dbc37#5894e3084a97bdbc017c9cc7e269d11b382dbc37"
 dependencies = [
  "base64-simd",
  "bytemuck",
@@ -1686,7 +1686,7 @@ dependencies = [
 [[package]]
 name = "mzdata-meta"
 version = "0.69.0"
-source = "git+https://github.com/MS-Simulation/mzdata?rev=d2006970f04af9298de5134724843bfd89b384e5#d2006970f04af9298de5134724843bfd89b384e5"
+source = "git+https://github.com/MS-Simulation/mzdata?rev=5894e3084a97bdbc017c9cc7e269d11b382dbc37#5894e3084a97bdbc017c9cc7e269d11b382dbc37"
 dependencies = [
  "bitflags",
  "chrono",
@@ -1701,7 +1701,7 @@ dependencies = [
 [[package]]
 name = "mzdata-param"
 version = "0.69.0"
-source = "git+https://github.com/MS-Simulation/mzdata?rev=d2006970f04af9298de5134724843bfd89b384e5#d2006970f04af9298de5134724843bfd89b384e5"
+source = "git+https://github.com/MS-Simulation/mzdata?rev=5894e3084a97bdbc017c9cc7e269d11b382dbc37#5894e3084a97bdbc017c9cc7e269d11b382dbc37"
 dependencies = [
  "log",
  "thiserror 2.0.20",
@@ -1710,7 +1710,7 @@ dependencies = [
 [[package]]
 name = "mzdata-spectrum"
 version = "0.69.0"
-source = "git+https://github.com/MS-Simulation/mzdata?rev=d2006970f04af9298de5134724843bfd89b384e5#d2006970f04af9298de5134724843bfd89b384e5"
+source = "git+https://github.com/MS-Simulation/mzdata?rev=5894e3084a97bdbc017c9cc7e269d11b382dbc37#5894e3084a97bdbc017c9cc7e269d11b382dbc37"
 dependencies = [
  "identity-hash",
  "log",
@@ -3166,9 +3166,9 @@ dependencies = [
 
 [[package]]
 name = "timsim-core"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2933a6831e9f3088df364b1fe03c905019ed37f7af6144fedf4f6ea409d74993"
+checksum = "c00c00ac0468d92d5646f23a80156700d8d80f16e69eae758ffad884f9c12939"
 dependencies = [
  "ms-io",
  "mscore",
