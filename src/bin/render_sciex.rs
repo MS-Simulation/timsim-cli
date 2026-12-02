@@ -2,14 +2,15 @@
 //! acquisition (SCIEX ZenoTOF, no IMS), the lean v2 counterpart of the v1 `timsim` build-from-`.wiff`.
 //!
 //! The Thermo path authors into a real `.raw` TEMPLATE (the template IS the schedule). SCIEX has no
-//! open template, and the native `.wiff` writer (`sciexwiff`) is legal-held — so here the schedule is
+//! open template, and the native `.wiff` writer (`sciexwiff`, cleared by legal) is not wired in here — so the schedule is
 //! SYNTHESISED from a SWATH window table via the public `timsim-core` acquisition scheme, and the output
 //! is vendor-neutral mzML (DiaNN/alphaDIA-readable). Same render kernels as `timsim-render-thermo`:
 //!   - **MS1:** every active precursor's isotope centroids, scaled by `abundance · elution(rt)`.
 //!   - **MS2:** the fragment centroids of active precursors whose m/z falls in that window (soft-edge
 //!     quadrupole transmission), scaled by `abundance · elution · transmission`.
-//! No `.wiff`/`sciexwiff` dependency — the lean mzML render stays legally clean (native `.wiff` is a
-//! separate rustims-local satellite reusing the validated `sciexwiff` writer).
+//! No `.wiff`/`sciexwiff` dependency — the lean mzML render has no vendor-format dependency (native `.wiff`
+//! is a separate rustims-local satellite reusing the validated `sciexwiff` writer; `sciexwiff` is no
+//! longer legal-held, so wiring it in is now an engineering choice, not a legal one).
 
 use anyhow::{anyhow, Result};
 use arrow::array::{Array, Float32Array, Float64Array, ListArray, UInt64Array, UInt8Array};

@@ -41,7 +41,7 @@ cargo build --release --features sciex     # + timsim-render-sciex
 | `timsim-spectra` | `tdf` | Peptide ions → the instrument-independent MS1 + MS2 spectra (pure `(m/z, intensity)`, via mscore). The seam that lets one spectrum computation drive any instrument. |
 | `timsim-render` | `tdf` | **Bruker timsTOF `.d`** — see below. |
 | `timsim-render-thermo` | `thermo` | **Thermo Astral DIA `.raw`**, by authoring into a real template's scan slots (the template *is* the schedule): MS1 isotope centroids + DIA MS2 fragment centroids in each slot's inherited isolation window. `--fragment-spectra` can point at a device-specific predictor (e.g. Orbitrap-HCD) while everything else is held fixed. |
-| `timsim-render-sciex` | `sciex` | **SCIEX ZenoTOF SWATH → open mzML** (no IMS). The schedule is *synthesised* from a SWATH window table rather than copied from a template, and the output is vendor-neutral mzML. No `sciexwiff` dependency — the lean path stays legally clean. |
+| `timsim-render-sciex` | `sciex` | **SCIEX ZenoTOF SWATH → open mzML** (no IMS). The schedule is *synthesised* from a SWATH window table rather than copied from a template, and the output is vendor-neutral mzML. No `sciexwiff` dependency — the lean path needs no vendor writer (`sciexwiff` is cleared by legal, but native `.wiff` is not wired in). |
 
 ## `timsim-render` — the Bruker path
 
