@@ -321,7 +321,7 @@
   "not_exercised": [
     {
       "writer": "SCIEX native .wiff",
-      "reason": "No .wiff writer exists in this repo and none is reachable: sciexwiff is legal-held and lives in the rustims satellite. timsim-render-sciex emits open mzML, which IS covered above. No .wiff template exists on this machine either."
+      "reason": "No .wiff writer exists in this repo and none is reachable: sciexwiff (cleared by legal, no longer held) lives in the rustims satellite. timsim-render-sciex emits open mzML, which IS covered above. No .wiff template exists on this machine either."
     },
     {
       "writer": "timsim-render-bench",

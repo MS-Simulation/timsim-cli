@@ -372,7 +372,7 @@ set in CI once the fixtures are provisioned there.
 **Not exercised, and why:**
 
 * **SCIEX native `.wiff`** — no `.wiff` writer exists in this repo or is reachable from it
-  (`sciexwiff` is legal-held and lives in the rustims satellite), and no `.wiff` template exists on
+  (`sciexwiff` — cleared by legal, no longer held — lives in the rustims satellite), and no `.wiff` template exists on
   this machine. The open-mzML SCIEX path *is* covered.
 * **`timsim-render-bench`** — not a writer. It renders into memory to measure throughput and emits no
   artifact to hash. It shares `stream_render_flat` and the shared validators with `timsim-render`, so

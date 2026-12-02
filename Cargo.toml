@@ -83,7 +83,8 @@ tdf = ["dep:ms-io", "dep:mscore", "dep:timsim-types", "dep:rusqlite"]
 thermo = ["dep:ms-io", "dep:timsim-core", "timsim-core/thermo", "dep:mscore", "dep:rusqlite", "dep:thermorawfile"]
 # The SCIEX ZenoTOF SWATH -> open mzML render driver (timsim-render-sciex): pulls timsim-core's mzml
 # feature (mzdata-backed writer) + mscore (quadrupole transmission). NO ms-io, NO thermorawfile, NO
-# sciexwiff/sciex-io — the lean mzML path is legally clean (native .wiff is a rustims-local satellite).
+# sciexwiff/sciex-io — the lean mzML path needs no vendor writer (native .wiff is a rustims-local satellite;
+# sciexwiff has been cleared by legal, so it is no longer held).
 #   cargo build --release -p timsim-cli --features sciex
 sciex = ["dep:timsim-core", "timsim-core/mzml", "dep:mscore"]
 
